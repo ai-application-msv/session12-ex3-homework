@@ -1,0 +1,13 @@
+=== PROMPT SINH CODE (Dành cho AI) ===
+"Đóng vai một Senior Backend Developer chuyên về Java Spring Boot. Đội ngũ BA đã phê duyệt tài liệu SRS cho dự án Ngân hàng số eKYC. Yêu cầu của bạn là xây dựng API endpoint cho chức năng 'Đăng ký mở tài khoản cơ bản'.
+
+Input (Request): fullName, phone, email, citizenId (Số CCCD).
+Output (Response): accountId, accountNumber, status (PENDING/ACTIVE).
+
+Yêu cầu chi tiết:
+1. Sinh đầy đủ các class theo cấu trúc thiết kế 3 lớp (Controller - Service - Repository/Entity) trong Spring Boot.
+2. Mã nguồn phải có JavaDoc giải thích các class/method và comment tiếng Việt trong các đoạn logic xử lý.
+3. Áp dụng Data Validation đầy đủ cho Request DTO (ví dụ: @NotBlank, @Email, và validation cho định dạng citizenId chuẩn 12 số).
+4. Sinh một sơ đồ kiến trúc hệ thống (Architecture Diagram) bằng Mermaid JS mô tả luồng xử lý từ Client -> Controller -> Service -> Database.
+
+Vui lòng cung cấp toàn bộ code trong một file Markdown."
